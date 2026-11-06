@@ -1,7 +1,7 @@
-name: yml error
+name: YAML error
 on: push
 jobs:
   run:
     runs-on: ubuntu-latest
-    steps:
-                        - run: echo "YML Syntax error"
+      steps:
+        - run: echo "YAML Syntax Error"
