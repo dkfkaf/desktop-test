@@ -4,4 +4,4 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-       - run: echo "YML Syntax error"
+                        - run: echo "YML Syntax error"
