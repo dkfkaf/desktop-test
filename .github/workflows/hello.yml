@@ -1,7 +1,7 @@
-name: Hello #해당 yml파일에 대한 아이디를 의미,생략은 가능하나 지정을 추천,블록별로 가능
-on: push  #해당 워크플로우가 언제 실행될 건지 결정하는 것<- When, 배열을 사용해 여러 개 이벤트를 지정가능, 깃허브에서 발생할 수있는 모든 이벤트에대해 트리거
+name: Shell Command #해당 yml파일에 대한 아이디를 의미,생략은 가능하나 지정을 추천,블록별로 가능
+on: workflow_dispatch  #해당 워크플로우가 언제 실행될 건지 결정하는 것<- When, 배열을 사용해 여러 개 이벤트를 지정가능, 깃허브에서 발생할 수있는 모든 이벤트에대해 트리거
 jobs:     # 해당 워크플로우가 무엇을 할건지 결정하는 것<- what, jobs별로 러너가 생김
-  hello:  #러너라는 놈 해당 잡의 id, 예약어가 아님
+  run:  #러너라는 놈 해당 잡의 id, 예약어가 아님
     runs-on: ubuntu-latest  #어디서 돌릴 것이냐,os를 선언하는 부분  
     steps: #처리 순쉬는 위에서 아래로
       - name: Check enviroment
@@ -10,11 +10,5 @@ jobs:     # 해당 워크플로우가 무엇을 할건지 결정하는 것<- wha
           pwd
           echo "File list:"
           ls -la
-      - name: Check File
-        run: |
-          if [ -f "README.md"]; then
-      - run: echo "Hello, world!!"  #run는 쉘 명령어 터미널 명령어다., 우분투 명령어임,
-      - uses: actions/checkout@v4 #제 3자가 만든 워크플로우를 가져오는 명령어
 
-  test:
-    runs-on: ubuntu-latest
+   
