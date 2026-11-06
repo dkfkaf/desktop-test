@@ -1,0 +1,8 @@
+name: Hello #해당 yml파일에 대한 아이디를 의미
+on: push  #해당 워크플로우가 언제 실행될 건지 결정하는 것<- When
+jobs:     # 해당 워크플로우가 무엇을 할건지 결정하는 것<- what
+  hello:  #러너라는 놈
+    runs-on: ubuntu-latest  #어디서 돌릴 것이냐,os를 선언하는 부분  
+    steps:
+      - run: echo "Hello, world!!"  #run는 쉘 명령어 터미널 명령어다.
+      - uses: actions/checkout@v4 #제 3자가 만든 워크플로우를 가져오는 명령어
