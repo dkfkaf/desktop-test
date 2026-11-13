@@ -8,7 +8,7 @@ jobs:
       - name: Create Sample File
         run: |
           echo "Hello GitHub Actions" > sample.txt
-      - uses: actions/checkout@v5
+    
 
       # 2. 해시 생성
       - name: Hash Test
@@ -18,7 +18,8 @@ jobs:
           RESULT_MISSING: "${{ hashFiles('missing.txt') }}"
         run: printenv | grep '^RESULT_' | sort
       
-
+      - uses: actions/checkout@v5
+#이진트리로 해시파일 찾을 수 있음
       - name: GitHub File Hash
         env:
           RESULT_YML: "${{ hashFiles('.github/workflows/*.yml') }}"
