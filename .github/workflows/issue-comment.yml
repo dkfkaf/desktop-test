@@ -1,3 +1,5 @@
+#푸쉬가 될때마다 이슈가 자동 생성되게 해보기 숙제()
+
 name: Issue Comment Example
 on:
   issues:
