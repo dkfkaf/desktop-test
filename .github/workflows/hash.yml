@@ -20,5 +20,5 @@ jobs:
       - uses: actions/checkout@v5
       - name: GitHub File Hash
         env:
-          RESULT_YAML: "${{ hashFiles('.github/workflows/*.yaml') }}"
+          RESULT_YML: "${{ hashFiles('.github/workflows/*.yml') }}"
         run: printenv | grep '^RESULT_'
