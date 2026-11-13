@@ -13,6 +13,7 @@ jobs:
           RESULT_SCORE: "${{ fromJSON(env.STUDENT).score }}"
           RESULT_PASSED: "${{ fromJSON(env.STUDENT).passed }}"
 
+#따옴표 일어버리면 엿됨
           # toJSON() 함수
           RESULT_JSON: "${{ toJSON(fromJSON(env.STUDENT)) }}"
         run: |
