@@ -1,4 +1,4 @@
-name: internediate environment variable Demo
+name: Intermediate Environment Variable Demo
 
 on:
   workflow_dispatch:
@@ -7,12 +7,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
 
+    # Job 수준 환경 변수
     env:
       APP_NAME: MyPythonApp
       PYTHON_VERSION: '3.12'
       TEST_MODE: 'development'
       ACTOR: ${{ github.actor }}
-    
+
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -20,7 +21,7 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: ${{ env.PYTHON_VERSION}}
+          python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Print Environment
         run: |
@@ -34,4 +35,3 @@ jobs:
 
       - name: Context Environment
         run: echo "$ACTOR"
-
